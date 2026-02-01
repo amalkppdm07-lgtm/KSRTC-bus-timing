@@ -1,0 +1,7 @@
+{
+  "name": "KSRTC Live Connect",
+  "description": "A comprehensive real-time KSRTC bus tracking and schedule platform with AI-powered route planning and instant delay alerts.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
